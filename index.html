@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/jpeg" href="assets/pantera.jpg">
+<title>NOIR — Design de Alta Performance</title>
+<meta name="description" content="Portfólio premium de design digital: sites institucionais, landing pages, lojas virtuais e automações. Precisão, velocidade e elegância.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Archivo+Expanded:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<div class="ambient">
+  <div class="grid"></div>
+  <div class="moon"></div>
+  <div class="stars" id="starsField"></div>
+  <div class="glow"></div>
+  <div class="glow2"></div>
+  <div class="ring r1"></div>
+  <div class="ring r2"></div>
+
+  <!-- Floating geometric elements (parallax + drift) -->
+  <div class="float-wrap" data-depth="0.03" style="top:14%;left:8%;">
+    <svg class="float-el fe1" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="18" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+    </svg>
+  </div>
+  <div class="float-wrap" data-depth="0.06" style="top:62%;left:5%;">
+    <svg class="float-el fe2" viewBox="0 0 40 40">
+      <rect x="4" y="4" width="26" height="26" rx="6" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1" transform="rotate(18 17 17)"/>
+    </svg>
+  </div>
+  <div class="float-wrap" data-depth="0.05" style="top:8%;left:78%;">
+    <svg class="float-el fe3" viewBox="0 0 40 40">
+      <path d="M20 4 L36 30 L4 30 Z" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    </svg>
+  </div>
+  <div class="float-wrap" data-depth="0.02" style="top:40%;left:88%;">
+    <svg class="float-el fe4" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="3" fill="rgba(255,255,255,0.35)"/>
+    </svg>
+  </div>
+  <div class="float-wrap" data-depth="0.045" style="top:80%;left:72%;">
+    <svg class="float-el fe5" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="14" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+    </svg>
+  </div>
+  <div class="float-wrap" data-depth="0.035" style="top:28%;left:48%;">
+    <svg class="float-el fe6" viewBox="0 0 40 40">
+      <path d="M20 6 L34 20 L20 34 L6 20 Z" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    </svg>
+  </div>
+  <div class="float-wrap" data-depth="0.055" style="top:92%;left:20%;">
+    <svg class="float-el fe7" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="2.5" fill="rgba(255,255,255,0.3)"/>
+    </svg>
+  </div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header id="header">
+  <div class="wrap">
+    <nav>
+      <a href="#home" class="mark">
+        <img src="assets/pantera.jpg" alt="Logo NOIR" class="mark-logo">
+        <span class="mark-word">NOIR</span>
+      </a>
+      <ul class="nav-links" id="mainNav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#demo">Portfólio</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#precos">Preços</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#contato" class="btn btn-solid">Vamos conversar →</a>
+        <button type="button" class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-left">
+        <div class="eyebrow reveal">DESIGN DIGITAL DE ALTA PERFORMANCE</div>
+        <h1 style="margin-top:22px;">
+          <span class="reveal">PRECISÃO</span>
+          <span class="reveal outline">EM CADA</span>
+          <span class="reveal">MOVIMENTO</span>
+        </h1>
+        <p class="lead reveal">Sites e experiências digitais desenhados com a disciplina de quem persegue um único objetivo: resultado. Sem ruído, sem excesso — apenas o essencial, executado com precisão cirúrgica.</p>
+        <div class="hero-cta reveal">
+          <a href="#demo" class="btn btn-solid">Ver projetos</a>
+          <a href="#contato" class="btn btn-ghost">Iniciar um projeto</a>
+        </div>
+        <div class="hero-scroll reveal">
+          <div class="line"></div>
+          ROLE PARA EXPLORAR
+        </div>
+      </div>
+      <div class="hero-right reveal" style="background-image:url('assets/fundador.png');">
+        <div class="frame-label">
+          <b>NOIR — Fundador</b>
+          <span>2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- ============ SOBRE ============ -->
+  <section id="sobre">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Quem<br>está por trás</h2>
+        <p>Design não é decoração. É a diferença entre ser esquecido e ser lembrado.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Sou um designer e desenvolvedor dedicado a criar identidades digitais que não passam despercebidas. Acredito que o que separa o bom do inesquecível é a coragem de remover, não de adicionar.</p>
+          <p>Trabalho sozinho, por escolha — cada projeto recebe atenção total, do primeiro esboço ao último pixel. Sem intermediários, sem processos genéricos. Apenas um método refinado, aplicado com rigor.</p>
+          <div class="specialties">
+            <span class="chip">Web Design</span>
+            <span class="chip">UI/UX</span>
+            <span class="chip">Branding Digital</span>
+            <span class="chip">E-commerce</span>
+            <span class="chip">Automação</span>
+            <span class="chip">Motion</span>
+          </div>
+        </div>
+
+        <div class="stats stagger">
+          <div class="stat reveal"><span class="num">01</span><span class="label">Design sob medida</span></div>
+          <div class="stat reveal"><span class="num">02</span><span class="label">Atenção aos detalhes</span></div>
+          <div class="stat reveal"><span class="num">03</span><span class="label">Experiência responsiva</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- ============ DEMONSTRAÇÃO ============ -->
+  <section id="demo">
+    <div class="wrap">
+      <div class="sec-head reveal"><h2>Projetos<br>em movimento</h2><p>Conheça a Rumo, nosso projeto recente, e acompanhe o que vem a seguir.</p></div>
+      <div class="projects-grid">
+        <article class="project-card reveal project-featured">
+          <div class="project-art"><span class="project-monogram">RUMO<span>GESTÃO FINANCEIRA</span></span></div>
+          <div class="project-copy"><span class="chip">Projeto recente</span><h3>Rumo</h3><p>Uma plataforma para organizar as finanças, acompanhar resultados e planejar compromissos.</p><a class="btn btn-solid" href="https://rumo-nr.vercel.app/" target="_blank" rel="noopener noreferrer">Conhecer a Rumo ↗</a></div>
+        </article>
+        <article class="project-card reveal"><div class="project-art project-pending" aria-hidden="true">01 / EM BREVE</div><div class="project-copy"><span class="chip">Projeto em andamento</span><h3>Próximo projeto</h3><p>Uma nova experiência digital está sendo preparada. Os detalhes serão apresentados após a conclusão.</p></div></article>
+        <article class="project-card reveal"><div class="project-art project-pending" aria-hidden="true">02 / EM BREVE</div><div class="project-copy"><span class="chip">Projeto em andamento</span><h3>Próximo projeto</h3><p>Mais uma ideia ganhando forma. Acompanhe as próximas atualizações do portfólio da Noir.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- ============ SERVIÇOS ============ -->
+  <section id="servicos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>O que eu<br>construo</h2>
+        <p>Soluções digitais completas, da concepção à automação — sempre com o mesmo padrão de excelência.</p>
+      </div>
+
+      <div class="services-grid stagger">
+
+        <div class="service-card reveal" style="--i:0;">
+          <svg class="service-icon" viewBox="0 0 44 44" fill="none"><rect x="4" y="4" width="36" height="36" rx="6" stroke="#fff" stroke-width="1.4"/><path d="M4 16H40" stroke="#fff" stroke-width="1.4"/><circle cx="10" cy="10" r="1.4" fill="#fff"/></svg>
+          <h3>Web Design</h3>
+          <p>Interfaces autorais que traduzem a essência da marca em cada detalhe visual.</p>
+        </div>
+
+        <div class="service-card reveal" style="--i:1;">
+          <svg class="service-icon" viewBox="0 0 44 44" fill="none"><path d="M8 38V14L22 4L36 14V38" stroke="#fff" stroke-width="1.4"/><path d="M17 38V24H27V38" stroke="#fff" stroke-width="1.4"/></svg>
+          <h3>Landing Pages</h3>
+          <p>Páginas de alta conversão, construídas com foco absoluto em performance.</p>
+        </div>
+
+        <div class="service-card reveal" style="--i:2;">
+          <svg class="service-icon" viewBox="0 0 44 44" fill="none"><rect x="6" y="10" width="32" height="26" rx="4" stroke="#fff" stroke-width="1.4"/><path d="M6 18H38" stroke="#fff" stroke-width="1.4"/><path d="M14 10V6H30V10" stroke="#fff" stroke-width="1.4"/></svg>
+          <h3>Sites Institucionais</h3>
+          <p>Presença digital sólida e sofisticada para marcas que exigem credibilidade.</p>
+        </div>
+
+        <div class="service-card reveal" style="--i:3;">
+          <svg class="service-icon" viewBox="0 0 44 44" fill="none"><path d="M8 14L22 6L36 14V32L22 40L8 32Z" stroke="#fff" stroke-width="1.4"/><path d="M22 6V40" stroke="#fff" stroke-width="1.4" opacity="0.5"/></svg>
+          <h3>Lojas Virtuais</h3>
+          <p>E-commerces rápidos, intuitivos e desenhados para vender sem esforço.</p>
+        </div>
+
+        <div class="service-card reveal" style="--i:4;">
+          <svg class="service-icon" viewBox="0 0 44 44" fill="none"><circle cx="14" cy="14" r="6" stroke="#fff" stroke-width="1.4"/><circle cx="30" cy="30" r="6" stroke="#fff" stroke-width="1.4"/><path d="M18 18L26 26" stroke="#fff" stroke-width="1.4"/></svg>
+          <h3>Automações</h3>
+          <p>Fluxos inteligentes que economizam tempo e eliminam tarefas repetitivas.</p>
+        </div>
+
+        <div class="service-card reveal" style="--i:5;">
+          <svg class="service-icon" viewBox="0 0 44 44" fill="none"><path d="M6 30L16 14L26 24L38 8" stroke="#fff" stroke-width="1.4"/><path d="M30 8H38V16" stroke="#fff" stroke-width="1.4"/></svg>
+          <h3>Otimização & SEO</h3>
+          <p>Sites rápidos, acessíveis e preparados para performar nos buscadores.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- ============ PROCESSO ============ -->
+  <section class="tight" id="processo">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Como o processo<br>funciona</h2>
+        <p>Cinco etapas, uma direção só: transformar ideia em resultado mensurável.</p>
+      </div>
+
+      <div class="process-line stagger">
+        <div class="process-step reveal" style="--i:0;"><div class="dot">01</div><h4>Briefing</h4><p>Entendimento profundo do negócio, objetivos e público.</p></div>
+        <div class="process-step reveal" style="--i:1;"><div class="dot">02</div><h4>Planejamento</h4><p>Estrutura, conteúdo e estratégia definidos com clareza.</p></div>
+        <div class="process-step reveal" style="--i:2;"><div class="dot">03</div><h4>Design</h4><p>Identidade visual criada sob medida para a marca.</p></div>
+        <div class="process-step reveal" style="--i:3;"><div class="dot">04</div><h4>Desenvolvimento</h4><p>Código limpo, rápido e construído para durar.</p></div>
+        <div class="process-step reveal" style="--i:4;"><div class="dot">05</div><h4>Entrega</h4><p>Site no ar, testado, otimizado e pronto para performar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- ============ PREÇOS ============ -->
+  <section id="precos">
+    <div class="wrap">
+      <div class="price-watermark" aria-hidden="true">PREÇOS</div>
+
+      <div class="sec-head reveal">
+        <h2>Investimento<br>transparente</h2>
+        <p>Escolha o escopo ideal para o seu momento. Sem letras miúdas, sem surpresas — só clareza do início ao fim.</p>
+      </div>
+
+      <div class="price-cta-top reveal">
+        <a href="#contato" class="btn btn-solid btn-lg wa-btn-generic" target="_blank" rel="noopener noreferrer">Solicitar Orçamento →</a>
+        <span class="price-cta-note">Vamos definir o melhor escopo para o seu projeto</span>
+      </div>
+
+      <div class="price-grid stagger">
+
+        <div class="price-card reveal" style="--i:0;">
+          <div class="price-icon">
+            <svg viewBox="0 0 44 44" fill="none"><path d="M22 4C26 10 28 16 28 22C28 26 25 29 22 30C19 29 16 26 16 22C16 16 18 10 22 4Z" stroke="#fff" stroke-width="1.4"/><path d="M16 26L10 32L14 33L15 37L20 31" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><path d="M28 26L34 32L30 33L29 37L24 31" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><circle cx="22" cy="20" r="3" stroke="#fff" stroke-width="1.4"/></svg>
+          </div>
+          <div class="price-name">Landing Page</div>
+          <div class="price-value"><span class="currency">R$</span>197</div>
+          <div class="price-desc">Página única, feita para converter tráfego pago em cliente.</div>
+          <ul class="price-features">
+            <li>Página focada em conversão</li>
+            <li>Design responsivo</li>
+            <li>Integração com WhatsApp</li>
+            <li>CTAs estratégicos</li>
+            <li>Ideal para tráfego pago</li>
+          </ul>
+          <a href="#contato" class="btn btn-dark wa-btn" data-plan="Landing Page" data-price="197">Quero este plano</a>
+        </div>
+
+        <div class="price-card reveal" style="--i:1;">
+          <div class="price-icon">
+            <svg viewBox="0 0 44 44" fill="none"><rect x="8" y="14" width="28" height="20" rx="3" stroke="#fff" stroke-width="1.4"/><path d="M16 14V10C16 8.34 17.34 7 19 7H25C26.66 7 28 8.34 28 10V14" stroke="#fff" stroke-width="1.4"/><path d="M8 22H36" stroke="#fff" stroke-width="1.4"/></svg>
+          </div>
+          <div class="price-name">Site Profissional</div>
+          <div class="price-value"><span class="currency">R$</span>297</div>
+          <div class="price-desc">Presença completa, com a identidade da sua marca em cada seção.</div>
+          <ul class="price-features">
+            <li>Site completo, várias seções</li>
+            <li>Integração com WhatsApp</li>
+            <li>Formulário de contato</li>
+            <li>Identidade visual personalizada</li>
+            <li>Design responsivo</li>
+          </ul>
+          <a href="#contato" class="btn btn-dark wa-btn" data-plan="Site Profissional" data-price="297">Quero este plano</a>
+        </div>
+
+        <div class="price-card featured reveal" style="--i:2;">
+          <div class="price-badge">Mais escolhido</div>
+          <div class="price-icon">
+            <svg viewBox="0 0 44 44" fill="none"><path d="M6 16L14 22L22 9L30 22L38 16L35 33H9L6 16Z" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><circle cx="22" cy="37" r="1.6" fill="#fff"/></svg>
+          </div>
+          <div class="price-name">Site Premium</div>
+          <div class="price-value"><span class="currency">R$</span>497</div>
+          <div class="price-desc">Design exclusivo e recursos avançados para quem exige mais.</div>
+          <ul class="price-features">
+            <li>Design 100% exclusivo</li>
+            <li>Animações modernas</li>
+            <li>Recursos avançados</li>
+            <li>Painel administrativo</li>
+            <li>Experiência premium</li>
+          </ul>
+          <a href="#contato" class="btn btn-solid wa-btn" data-plan="Site Premium" data-price="497">Quero este plano</a>
+        </div>
+
+        <div class="price-card reveal" style="--i:3;">
+          <div class="price-badge price-badge-alt">Mais completo</div>
+          <div class="price-icon">
+            <svg viewBox="0 0 44 44" fill="none"><path d="M24 4L10 25H21L18 40L34 18H23L24 4Z" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="price-name">Site Interativo</div>
+          <div class="price-value"><span class="currency">R$</span>797</div>
+          <div class="price-desc">Experiência visual avançada, sob medida, do início ao fim.</div>
+          <ul class="price-features">
+            <li>Experiência visual avançada</li>
+            <li>Animações e microinterações</li>
+            <li>Efeitos modernos</li>
+            <li>Funcionalidades personalizadas</li>
+            <li>Painel administrativo</li>
+            <li>Experiência premium diferenciada</li>
+          </ul>
+          <a href="#contato" class="btn btn-dark wa-btn" data-plan="Site Interativo" data-price="797">Quero este plano</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <!-- ============ CONTATO ============ -->
+  <section id="contato">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Vamos criar<br>algo memorável</h2>
+        <p>Conte um pouco sobre o seu projeto e prepare o primeiro contato com a Noir.</p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="reveal" id="contactForm">
+          <div class="field"><label for="contactName">Nome</label><input id="contactName" name="name" maxlength="120" autocomplete="name" type="text" placeholder="Seu nome completo" required></div>
+          <div class="field"><label for="contactEmail">Email</label><input id="contactEmail" name="email" maxlength="254" autocomplete="email" type="email" placeholder="seuemail@exemplo.com" required></div>
+          <div class="field"><label for="contactMessage">Mensagem</label><textarea id="contactMessage" name="message" maxlength="3000" placeholder="Conte sobre o seu projeto..." required></textarea></div>
+          <button type="submit" id="contactSubmit" class="btn btn-solid" style="margin-top:10px;">Copiar resumo do projeto →</button><p id="contactStatus" class="contact-note" role="status">Os canais da Noir estão em preparação. Você pode copiar seu resumo; nenhuma mensagem é enviada ou armazenada neste site.</p>
+        </form>
+
+        <div class="contact-side reveal">
+          <h3>Outros canais</h3>
+          <div class="contact-links">
+            <a href="#contato" target="_blank" rel="noopener noreferrer" class="wa-btn-generic">WhatsApp <span class="arrow">→</span></a>
+            <span class="instagram-pending contact-note">Instagram em breve</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <a href="#home" class="mark">
+        <img src="assets/pantera.jpg" alt="Logo NOIR" class="mark-logo">
+        <span class="mark-word">NOIR</span>
+      </a>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Navegação</h5>
+          <a href="#home">Home</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#demo">Portfólio</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#precos">Preços</a>
+        </div>
+        <div class="footer-col">
+          <h5>Contato</h5>
+          <a href="#contato" target="_blank" rel="noopener noreferrer" class="wa-btn-generic">WhatsApp</a>
+          <span class="instagram-pending contact-note">Instagram em breve</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 NOIR. Todos os direitos reservados.</span>
+      <div class="footer-socials">
+        <span class="instagram-pending contact-note">Instagram em breve</span>
+        <a href="#contato" target="_blank" rel="noopener noreferrer" class="wa-btn-generic">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ AUDIO PLAYER (aguardando arquivo) ============ -->
+<audio id="bgAudio" loop preload="none"></audio>
+<button id="audioToggle" class="audio-toggle" hidden aria-pressed="false" aria-label="Tocar música de fundo">
+  <span class="audio-bars">
+    <span></span><span></span><span></span><span></span>
+  </span>
+</button>
+
+<script src="assets/config.js" defer></script>
+<script src="assets/site.js" defer></script>
+
+</body>
+</html>
